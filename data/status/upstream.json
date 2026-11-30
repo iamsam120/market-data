@@ -1,19 +1,19 @@
 {
   "datasets": {},
   "upstream": {
-    "checked": "2026-11-23T04:23:27+00:00",
+    "checked": "2026-11-30T04:48:33+00:00",
     "repos": {
       "whit3rabbit/fear-greed-data": {
-        "pushed_at": "2026-11-21T03:43:32Z",
+        "pushed_at": "2026-11-28T04:28:35Z",
         "archived": false,
         "days": 2
       },
       "datasets/s-and-p-500": {
         "pushed_at": "2026-11-01T05:05:21Z",
         "archived": false,
-        "days": 21
+        "days": 28
       }
     }
   },
-  "updated": "2026-11-23T04:23:27+00:00"
+  "updated": "2026-11-30T04:48:34+00:00"
 }
