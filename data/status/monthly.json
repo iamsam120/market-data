@@ -2,15 +2,15 @@
   "datasets": {
     "vix": {
       "used": "cboe",
-      "checked": "2026-12-01",
+      "checked": "2026-12-03",
       "candidates": [
         {
           "rank": 1,
           "id": "cboe",
           "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-          "rows": 9327,
-          "latest": "2026-11-30",
-          "expected": "2026-11-23",
+          "rows": 9328,
+          "latest": "2026-12-01",
+          "expected": "2026-11-25",
           "fresh": true,
           "problems": []
         },
@@ -18,9 +18,9 @@
           "rank": 2,
           "id": "fred_vixcls",
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-          "rows": 9327,
-          "latest": "2026-11-27",
-          "expected": "2026-11-23",
+          "rows": 9329,
+          "latest": "2026-12-01",
+          "expected": "2026-11-25",
           "fresh": true,
           "problems": []
         }
@@ -29,18 +29,18 @@
     },
     "spx_daily": {
       "used": null,
-      "checked": "2026-12-01",
+      "checked": "2026-12-03",
       "candidates": [
         {
           "rank": 1,
           "id": "fred_sp500",
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-          "rows": 2512,
-          "latest": "2026-11-30",
-          "expected": "2026-11-23",
+          "rows": 2511,
+          "latest": "2026-12-01",
+          "expected": "2026-11-25",
           "fresh": true,
           "problems": [
-            "행 수가 줄었음 (2513 → 2512)"
+            "행 수가 줄었음 (2512 → 2511)"
           ]
         }
       ],
@@ -50,15 +50,15 @@
     },
     "ndx_daily": {
       "used": "fred_nasdaq100",
-      "checked": "2026-12-01",
+      "checked": "2026-12-03",
       "candidates": [
         {
           "rank": 1,
           "id": "fred_nasdaq100",
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQ100",
-          "rows": 10309,
-          "latest": "2026-11-30",
-          "expected": "2026-11-23",
+          "rows": 10310,
+          "latest": "2026-12-01",
+          "expected": "2026-11-25",
           "fresh": true,
           "problems": []
         }
@@ -67,7 +67,7 @@
     },
     "spx_monthly": {
       "used": "datasets_sp500",
-      "checked": "2026-12-01",
+      "checked": "2026-12-03",
       "candidates": [
         {
           "rank": 1,
@@ -83,8 +83,8 @@
           "rank": 2,
           "id": "last_good+fred",
           "url": "data/sources/sp500_monthly.csv + FRED SP500",
-          "rows": 1871,
-          "latest": "2026-11-01",
+          "rows": 1872,
+          "latest": "2026-12-01",
           "expected": "2026-10-01",
           "fresh": true,
           "problems": []
@@ -105,5 +105,5 @@
       "spx_monthly": "datasets_sp500"
     }
   },
-  "updated": "2026-12-01T11:58:43+00:00"
+  "updated": "2026-12-02T18:22:05+00:00"
 }
