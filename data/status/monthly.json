@@ -2,15 +2,15 @@
   "datasets": {
     "vix": {
       "used": "cboe",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "candidates": [
         {
           "rank": 1,
           "id": "cboe",
           "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-          "rows": 9328,
-          "latest": "2026-12-01",
-          "expected": "2026-11-25",
+          "rows": 9329,
+          "latest": "2026-12-02",
+          "expected": "2026-11-27",
           "fresh": true,
           "problems": []
         },
@@ -18,9 +18,9 @@
           "rank": 2,
           "id": "fred_vixcls",
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-          "rows": 9329,
-          "latest": "2026-12-01",
-          "expected": "2026-11-25",
+          "rows": 9330,
+          "latest": "2026-12-02",
+          "expected": "2026-11-27",
           "fresh": true,
           "problems": []
         }
@@ -28,37 +28,33 @@
       "alerts": []
     },
     "spx_daily": {
-      "used": null,
-      "checked": "2026-12-03",
+      "used": "fred_sp500",
+      "checked": "2026-12-04",
       "candidates": [
         {
           "rank": 1,
           "id": "fred_sp500",
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-          "rows": 2511,
-          "latest": "2026-12-01",
-          "expected": "2026-11-25",
+          "rows": 2512,
+          "latest": "2026-12-02",
+          "expected": "2026-11-27",
           "fresh": true,
-          "problems": [
-            "행 수가 줄었음 (2512 → 2511)"
-          ]
+          "problems": []
         }
       ],
-      "alerts": [
-        "spx_daily: 모든 출처 실패"
-      ]
+      "alerts": []
     },
     "ndx_daily": {
       "used": "fred_nasdaq100",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "candidates": [
         {
           "rank": 1,
           "id": "fred_nasdaq100",
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQ100",
-          "rows": 10310,
-          "latest": "2026-12-01",
-          "expected": "2026-11-25",
+          "rows": 10311,
+          "latest": "2026-12-02",
+          "expected": "2026-11-27",
           "fresh": true,
           "problems": []
         }
@@ -67,7 +63,7 @@
     },
     "spx_monthly": {
       "used": "datasets_sp500",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "candidates": [
         {
           "rank": 1,
@@ -96,8 +92,8 @@
     }
   },
   "tables": {
-    "month": "2026-11",
-    "built": "2026-11-01",
+    "month": "2026-12",
+    "built": "2026-12-04",
     "used": {
       "vix": "cboe",
       "spx_daily": "fred_sp500",
@@ -105,5 +101,5 @@
       "spx_monthly": "datasets_sp500"
     }
   },
-  "updated": "2026-12-02T18:22:05+00:00"
+  "updated": "2026-12-03T22:12:11+00:00"
 }
