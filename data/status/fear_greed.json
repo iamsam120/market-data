@@ -18,8 +18,8 @@
           "rank": 2,
           "id": "own",
           "url": "https://raw.githubusercontent.com/iamsam120/market-data/main/data/fear_greed.csv",
-          "rows": 282,
-          "latest": "2026-12-10",
+          "rows": 283,
+          "latest": "2026-12-11",
           "expected": "2026-12-10",
           "fresh": true,
           "problems": []
@@ -28,5 +28,5 @@
       "alerts": []
     }
   },
-  "updated": "2026-12-11T16:02:20+00:00"
+  "updated": "2026-12-12T11:35:28+00:00"
 }
