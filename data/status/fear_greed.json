@@ -1,20 +1,18 @@
 {
   "datasets": {
     "fear_greed": {
-      "used": "own",
+      "used": "whit3rabbit",
       "checked": "2026-12-16",
       "candidates": [
         {
           "rank": 1,
           "id": "whit3rabbit",
           "url": "https://raw.githubusercontent.com/whit3rabbit/fear-greed-data/main/fear-greed.csv",
-          "rows": 3988,
-          "latest": "2026-12-11",
+          "rows": 3990,
+          "latest": "2026-12-15",
           "expected": "2026-12-14",
-          "fresh": false,
-          "problems": [
-            "멈춤: 최신 2026-12-11 < 기대 2026-12-14"
-          ]
+          "fresh": true,
+          "problems": []
         },
         {
           "rank": 2,
@@ -27,10 +25,8 @@
           "problems": []
         }
       ],
-      "alerts": [
-        "fear_greed: 1순위 실패로 own 사용"
-      ]
+      "alerts": []
     }
   },
-  "updated": "2026-12-15T15:51:17+00:00"
+  "updated": "2026-12-15T19:58:58+00:00"
 }
