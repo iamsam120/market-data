@@ -1,8 +1,8 @@
 {
   "datasets": {
     "fear_greed": {
-      "used": "whit3rabbit",
-      "checked": "2026-12-15",
+      "used": "own",
+      "checked": "2026-12-16",
       "candidates": [
         {
           "rank": 1,
@@ -10,25 +10,27 @@
           "url": "https://raw.githubusercontent.com/whit3rabbit/fear-greed-data/main/fear-greed.csv",
           "rows": 3988,
           "latest": "2026-12-11",
-          "expected": "2026-12-11",
-          "fresh": true,
-          "problems": []
+          "expected": "2026-12-14",
+          "fresh": false,
+          "problems": [
+            "멈춤: 최신 2026-12-11 < 기대 2026-12-14"
+          ]
         },
         {
           "rank": 2,
           "id": "own",
           "url": "https://raw.githubusercontent.com/iamsam120/market-data/main/data/fear_greed.csv",
-          "rows": 283,
-          "latest": "2026-12-11",
-          "expected": "2026-12-11",
+          "rows": 284,
+          "latest": "2026-12-14",
+          "expected": "2026-12-14",
           "fresh": true,
           "problems": []
         }
       ],
       "alerts": [
-        "fear_greed: whit3rabbit와 own의 값이 다름 (최대 차이 3.3429)"
+        "fear_greed: 1순위 실패로 own 사용"
       ]
     }
   },
-  "updated": "2026-12-14T15:13:30+00:00"
+  "updated": "2026-12-15T15:51:17+00:00"
 }
