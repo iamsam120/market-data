@@ -2,7 +2,7 @@
   "datasets": {
     "fear_greed": {
       "used": "whit3rabbit",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "candidates": [
         {
           "rank": 1,
@@ -28,5 +28,5 @@
       "alerts": []
     }
   },
-  "updated": "2026-12-19T05:54:05+00:00"
+  "updated": "2026-12-20T00:16:06+00:00"
 }
