@@ -8,8 +8,8 @@
           "rank": 1,
           "id": "whit3rabbit",
           "url": "https://raw.githubusercontent.com/whit3rabbit/fear-greed-data/main/fear-greed.csv",
-          "rows": 3994,
-          "latest": "2026-12-21",
+          "rows": 3995,
+          "latest": "2026-12-22",
           "expected": "2026-12-21",
           "fresh": true,
           "problems": []
@@ -25,10 +25,8 @@
           "problems": []
         }
       ],
-      "alerts": [
-        "fear_greed: whit3rabbit와 own의 값이 다름 (최대 차이 3.1142)"
-      ]
+      "alerts": []
     }
   },
-  "updated": "2026-12-23T01:51:46+00:00"
+  "updated": "2026-12-23T06:52:09+00:00"
 }
